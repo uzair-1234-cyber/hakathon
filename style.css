@@ -1,0 +1,298 @@
+@import url("https://fonts.googleapis.com/css?family=Titillium+Web");
+* {
+  font-family: "Titillium Web", sans-serif;
+}
+body {
+  height: 2000px;
+}
+.navbar .navbar-brand {
+  font-size: 30px;
+}
+.navbar .nav-item {
+  padding: 10px 60px;
+}
+.navbar .nav-link {
+  font-size: 20px;
+  margin-left: 60px;
+  color: white;
+}
+.fa-bars {
+  color: #ffffff;
+  font-size: 30px;
+}
+.butt{
+width: 200px;
+height: 60px;
+border: 2px solid rgb(255, 255, 255);
+border-radius: 20px;
+position: absolute;
+right: 230px;
+top: 20px;
+background-color: black;
+color: white;
+
+}
+.buttt{
+width: 200px;
+height: 60px;
+border: 2px solid rgb(0, 0, 0);
+border-radius: 20px;
+position: absolute;
+right: 2px;
+top: 20px;
+background-color: red;
+
+}
+nav{
+  background-color: black;
+}
+.sectionone{
+  background-color: black;
+  width: 100%;
+  height: 1000px;
+  position: absolute;
+  top: 800px;
+}
+.firstheadline{
+  font-size: 60px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 25%;
+  margin-top: 7%;
+}
+.secondheadline{
+  font-size: 30px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 20%;
+  margin-top: 2%;
+
+}
+.BUT1{
+width: 200px;
+height: 60px;
+border: 2px solid rgb(255, 255, 255);
+border-radius: 20px;
+position: absolute;
+left: 200PX;
+top: 800px;
+background-color: black;
+color: white;
+}
+.BUT2{
+width: 200px;
+height: 60px;
+border: 2px solid rgb(255, 255, 255);
+border-radius: 20px;
+position: absolute;
+left: 600PX;
+top: 800px;
+background-color: black;
+color: white;
+}
+.BUT3{
+width: 200px;
+height: 60px;
+border: 2px solid rgb(255, 255, 255);
+border-radius: 20px;
+position: absolute;
+left: 950PX;
+top: 800px;
+background-color: black;
+color: white;
+}
+
+.BUT4{
+width: 200px;
+height: 60px;
+border: 2px solid rgb(255, 255, 255);
+border-radius: 20px;
+position: absolute;
+left: 1300PX;
+top: 800px;
+background-color: black;
+color: white;
+}
+
+
+
+.section2{
+  background-color: rgb(12, 12, 12);
+  width: 100%;
+  height: 1000px;
+  position: absolute;
+  top: 1000px;
+}
+
+
+
+ul {
+    margin: 0px;
+    padding: 0px;
+}
+.footer-section {
+  background: #151414;
+  position: relative;
+  top: 125%;
+}
+.footer-cta {
+  border-bottom: 1px solid #373636;
+}
+.single-cta i {
+  color: #ff5e14;
+  font-size: 30px;
+  float: left;
+  margin-top: 8px;
+}
+.cta-text {
+  padding-left: 15px;
+  display: inline-block;
+}
+.cta-text h4 {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.cta-text span {
+  color: #757575;
+  font-size: 15px;
+}
+.footer-content {
+  position: relative;
+  z-index: 2;
+}
+.footer-pattern img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 330px;
+  background-size: cover;
+  background-position: 100% 100%;
+}
+.footer-logo {
+  margin-bottom: 30px;
+}
+.footer-logo img {
+    max-width: 200px;
+}
+.footer-text p {
+  margin-bottom: 14px;
+  font-size: 14px;
+      color: #7e7e7e;
+  line-height: 28px;
+}
+.footer-social-icon span {
+  color: #fff;
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 20px;
+}
+.footer-social-icon a {
+  color: #fff;
+  font-size: 16px;
+  margin-right: 15px;
+}
+.footer-social-icon i {
+  height: 40px;
+  width: 40px;
+  text-align: center;
+  line-height: 38px;
+  border-radius: 50%;
+}
+.facebook-bg{
+  background: #3B5998;
+}
+.twitter-bg{
+  background: #55ACEE;
+}
+.google-bg{
+  background: #DD4B39;
+}
+.footer-widget-heading h3 {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  position: relative;
+}
+.footer-widget-heading h3::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -15px;
+  height: 2px;
+  width: 50px;
+  background: #ff5e14;
+}
+.footer-widget ul li {
+  display: inline-block;
+  float: left;
+  width: 50%;
+  margin-bottom: 12px;
+}
+.footer-widget ul li a:hover{
+  color: #ff5e14;
+}
+.footer-widget ul li a {
+  color: #878787;
+  text-transform: capitalize;
+}
+.subscribe-form {
+  position: relative;
+  overflow: hidden;
+}
+.subscribe-form input {
+  width: 100%;
+  padding: 14px 28px;
+  background: #2E2E2E;
+  border: 1px solid #2E2E2E;
+  color: #fff;
+}
+.subscribe-form button {
+    position: absolute;
+    right: 0;
+    background: #ff5e14;
+    padding: 13px 20px;
+    border: 1px solid #ff5e14;
+    top: 0;
+}
+.subscribe-form button i {
+  color: #fff;
+  font-size: 22px;
+  transform: rotate(-6deg);
+}
+.copyright-area{
+  background: #202020;
+  padding: 25px 0;
+}
+.copyright-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #878787;
+}
+.copyright-text p a{
+  color: #ff5e14;
+}
+.footer-menu li {
+  display: inline-block;
+  margin-left: 20px;
+}
+.footer-menu li:hover a{
+  color: #ff5e14;
+}
+.footer-menu li a {
+  font-size: 14px;
+  color: #878787;
+}
+
+
+
+
+
+
+
+
+
